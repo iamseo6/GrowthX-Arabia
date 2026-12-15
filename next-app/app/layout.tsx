@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import "./globals.css";
 
 const siteUrl = "https://growthxarabia.com";
@@ -14,6 +15,6 @@ export const metadata: Metadata = {
 };
 
 const organization = { "@context":"https://schema.org", "@type":"Organization", name:"GrowthX Arabia", url:siteUrl, email:"hello@growthxarabia.com", description:"AI readiness, transformation consulting, AI agents and workflow automation for businesses across Saudi Arabia and the GCC.", areaServed:["Saudi Arabia","United Arab Emirates","Bahrain","Kuwait","Oman","Qatar"], knowsAbout:["AI readiness","AI transformation","AI agents","Business process automation","WhatsApp automation","AI customer service"] };
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
  return <html lang="en"><body><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(organization)}} />{children}</body></html>;
 }
