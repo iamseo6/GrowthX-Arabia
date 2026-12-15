@@ -1,2 +1,2 @@
 import type { MetadataRoute } from "next";
-export default function sitemap(): MetadataRoute.Sitemap { const base="https://growthxarabia.com"; return ["/","/privacy","/terms"].map(path=>({url:base+path,lastModified:new Date(),changeFrequency:"monthly",priority:path==="/"?1:0.3})); }
+export default function sitemap(): MetadataRoute.Sitemap { const base="https://growthxarabia.com"; const pages:[string,number][]=[["/",1],["/ai-readiness",0.9],["/ai-agents",0.9],["/whatsapp-automation",0.9],["/industries/home-services",0.8],["/contact",0.7],["/ar",0.8],["/privacy",0.2],["/terms",0.2]]; return pages.map(([path,priority])=>({url:base+path,lastModified:new Date(),changeFrequency:"monthly",priority})); }
