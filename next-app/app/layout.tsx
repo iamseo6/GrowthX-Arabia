@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: { default: "GrowthX Arabia | AI Readiness & Transformation", template: "%s | GrowthX Arabia" },
   description: "Make your business AI-ready. GrowthX Arabia designs, implements and manages AI agents, intelligent workflows and automation for businesses across Saudi Arabia and the GCC.",
   applicationName: "GrowthX Arabia",
-  alternates: { canonical: "/" },
+  alternates: { canonical: "/", languages: { "en": "/", "ar": "/ar" } },
   openGraph: { type: "website", url: siteUrl, siteName: "GrowthX Arabia", title: "GrowthX Arabia | AI Readiness & Transformation", description: "Practical AI transformation for ambitious businesses across Saudi Arabia and the GCC." },
   twitter: { card: "summary_large_image", title: "GrowthX Arabia | AI Readiness & Transformation", description: "Make your business AI-ready." },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } }
