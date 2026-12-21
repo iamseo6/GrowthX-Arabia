@@ -2,6 +2,20 @@
 
 > GrowthX Arabia helps businesses across Saudi Arabia and the GCC become AI-ready through strategy, AI agents, conversational AI, workflow automation, implementation and ongoing management.
 
+## Main pages
+- Home: https://growthxarabia.com/
+- About: https://growthxarabia.com/about
+- AI readiness assessments: https://growthxarabia.com/ai-readiness
+- AI agents and assistants: https://growthxarabia.com/ai-agents
+- Arabic and English WhatsApp automation: https://growthxarabia.com/whatsapp-automation
+- Home services industry overview: https://growthxarabia.com/industries/home-services
+- Garage door businesses: https://growthxarabia.com/industries/garage-doors
+- HVAC businesses: https://growthxarabia.com/industries/hvac
+- Plumbing and electrical businesses: https://growthxarabia.com/industries/plumbing-electrical
+- Property and facility services: https://growthxarabia.com/industries/property-services
+- Contact: https://growthxarabia.com/contact
+- Arabic landing page: https://growthxarabia.com/ar
+
 ## Core capabilities
 - AI readiness assessments and transformation roadmaps
 - AI agents and assistants for customer service, lead qualification and internal workflows
